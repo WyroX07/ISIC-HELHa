@@ -13,8 +13,8 @@ export default function Header() {
     <>
       {/* Desktop Header */}
       <header className="hidden lg:block sticky top-0 z-40 bg-white/95 backdrop-blur-md shadow-md">
-        <div className="container mx-auto px-6">
-          <div className="flex items-center justify-between h-20">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div className="flex items-center justify-between h-16 lg:h-20">
             {/* Logo */}
             <Link href="/" className="flex items-center gap-3 group">
               <div className="w-12 h-12 rounded-full bg-[var(--burgundy)] flex items-center justify-center text-white font-bold text-xl group-hover:scale-110 transition-transform">
@@ -85,8 +85,8 @@ export default function Header() {
 
       {/* Mobile: Top Bar (minimal) */}
       <header className="lg:hidden sticky top-0 z-40 bg-white/95 backdrop-blur-md shadow-md">
-        <div className="container mx-auto px-4">
-          <div className="flex items-center justify-between h-16">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6">
+          <div className="flex items-center justify-between h-14 sm:h-16">
             <Link href="/" className="flex items-center gap-2">
               <div className="w-10 h-10 rounded-full bg-[var(--burgundy)] flex items-center justify-center text-white font-bold">
                 I
