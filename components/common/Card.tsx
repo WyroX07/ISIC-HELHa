@@ -28,19 +28,19 @@ export default function Card({
       )}
 
       {/* Content */}
-      <div className="p-6">
-        <h3 className="text-xl font-bold text-[var(--black)] mb-2 group-hover:text-[var(--burgundy)] transition-colors">
+      <div className="p-6 sm:p-7 lg:p-8">
+        <h3 className="text-xl sm:text-2xl font-bold text-[var(--black)] mb-3 sm:mb-4 group-hover:text-[var(--burgundy)] transition-colors">
           {title}
         </h3>
         {description && (
-          <p className="text-[var(--gray-dark)] line-clamp-3 text-sm leading-relaxed">
+          <p className="text-[var(--gray-dark)] line-clamp-3 text-sm sm:text-base leading-relaxed mb-4">
             {description}
           </p>
         )}
 
         {/* Hover indicator */}
         {href && (
-          <div className="mt-4 flex items-center text-[var(--burgundy)] text-sm font-medium group-hover:translate-x-2 transition-transform">
+          <div className="mt-5 flex items-center text-[var(--burgundy)] text-sm sm:text-base font-medium group-hover:translate-x-2 transition-transform">
             En savoir plus
             <svg
               className="w-4 h-4 ml-1"

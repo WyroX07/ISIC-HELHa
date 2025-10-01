@@ -5,7 +5,7 @@ export default function Home() {
   return (
     <>
       {/* Hero Section */}
-      <section className="relative min-h-screen flex items-center justify-center overflow-hidden px-4 sm:px-6 lg:px-8">
+      <section className="relative min-h-screen flex items-center justify-center overflow-hidden px-6 sm:px-12 lg:px-16 xl:px-24">
         {/* Background Gradient */}
         <div className="absolute inset-0 bg-gradient-to-br from-[var(--burgundy-dark)] via-[var(--burgundy)] to-[var(--burgundy-light)]" />
 
@@ -25,19 +25,19 @@ export default function Home() {
             </div>
           </div>
 
-          <h1 className="text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-bold mb-4 sm:mb-6 px-4">
+          <h1 className="text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-bold mb-6 sm:mb-8">
             ISIC-HELHa Mons
           </h1>
 
-          <p className="text-lg sm:text-xl md:text-2xl mb-3 sm:mb-4 font-medium text-white/90 px-4">
+          <p className="text-lg sm:text-xl md:text-2xl mb-4 sm:mb-5 font-medium text-white/90">
             Institut Supérieur Industriel Catholique
           </p>
 
-          <p className="text-base sm:text-lg md:text-xl mb-8 sm:mb-12 max-w-2xl mx-auto text-white/80 px-4">
+          <p className="text-base sm:text-lg md:text-xl mb-10 sm:mb-14 max-w-2xl mx-auto text-white/80 leading-relaxed">
             Cercle étudiant de la HELHa Mons - Tradition, Folklore et Convivialité
           </p>
 
-          <div className="flex flex-col sm:flex-row gap-4 justify-center px-4">
+          <div className="flex flex-col sm:flex-row gap-4 sm:gap-5 justify-center">
             <Button href="/le-cercle/histoire" variant="primary" size="lg">
               Découvrir notre histoire
             </Button>
@@ -56,31 +56,31 @@ export default function Home() {
       </section>
 
       {/* Quick Presentation */}
-      <section className="py-16 sm:py-20 lg:py-24 bg-white">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <section className="py-20 sm:py-24 lg:py-32 bg-white">
+        <div className="max-w-7xl mx-auto px-6 sm:px-12 lg:px-16 xl:px-24">
           <div className="max-w-4xl mx-auto text-center">
-            <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold text-[var(--black)] mb-4 sm:mb-6">
+            <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold text-[var(--black)] mb-6 sm:mb-8">
               Bienvenue à l&apos;ISIC
             </h2>
-            <p className="text-base sm:text-lg text-[var(--gray-dark)] leading-relaxed mb-8 sm:mb-12 px-4">
+            <p className="text-base sm:text-lg text-[var(--gray-dark)] leading-relaxed mb-12 sm:mb-16">
               Le cercle ISIC-HELHa est le cercle étudiant de l&apos;Institut Supérieur Industriel
               Catholique à Mons. Fondé sur des valeurs de tradition, de folklore et de convivialité,
               nous perpétuons l&apos;esprit estudiantin montois depuis des décennies.
             </p>
 
             {/* Stats */}
-            <div className="grid grid-cols-3 gap-4 sm:gap-8 max-w-2xl mx-auto">
+            <div className="grid grid-cols-3 gap-6 sm:gap-12 lg:gap-16 max-w-3xl mx-auto">
               <div className="text-center">
-                <div className="text-3xl sm:text-4xl lg:text-5xl font-bold text-[var(--burgundy)] mb-2">4</div>
-                <div className="text-xs sm:text-sm text-[var(--gray-dark)]">Régionales</div>
+                <div className="text-4xl sm:text-5xl lg:text-6xl font-bold text-[var(--burgundy)] mb-3">4</div>
+                <div className="text-sm sm:text-base text-[var(--gray-dark)]">Régionales</div>
               </div>
               <div className="text-center">
-                <div className="text-3xl sm:text-4xl lg:text-5xl font-bold text-[var(--burgundy)] mb-2">100+</div>
-                <div className="text-xs sm:text-sm text-[var(--gray-dark)]">Membres actifs</div>
+                <div className="text-4xl sm:text-5xl lg:text-6xl font-bold text-[var(--burgundy)] mb-3">100+</div>
+                <div className="text-sm sm:text-base text-[var(--gray-dark)]">Membres actifs</div>
               </div>
               <div className="text-center">
-                <div className="text-3xl sm:text-4xl lg:text-5xl font-bold text-[var(--burgundy)] mb-2">50+</div>
-                <div className="text-xs sm:text-sm text-[var(--gray-dark)]">Années d&apos;histoire</div>
+                <div className="text-4xl sm:text-5xl lg:text-6xl font-bold text-[var(--burgundy)] mb-3">50+</div>
+                <div className="text-sm sm:text-base text-[var(--gray-dark)]">Années d&apos;histoire</div>
               </div>
             </div>
           </div>
@@ -88,10 +88,10 @@ export default function Home() {
       </section>
 
       {/* Upcoming Events Preview */}
-      <section className="py-16 sm:py-20 lg:py-24 bg-[var(--gray-light)]">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="text-center mb-10 sm:mb-12 lg:mb-16">
-            <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold text-[var(--black)] mb-3 sm:mb-4">
+      <section className="py-20 sm:py-24 lg:py-32 bg-[var(--gray-light)]">
+        <div className="max-w-7xl mx-auto px-6 sm:px-12 lg:px-16 xl:px-24">
+          <div className="text-center mb-12 sm:mb-16 lg:mb-20">
+            <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold text-[var(--black)] mb-4 sm:mb-6">
               Prochains Événements
             </h2>
             <p className="text-base sm:text-lg text-[var(--gray-dark)]">
@@ -99,7 +99,7 @@ export default function Home() {
             </p>
           </div>
 
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 lg:gap-8 mb-10 sm:mb-12">
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 lg:gap-10 xl:gap-12 mb-12 sm:mb-16">
             {/* Placeholder Events */}
             <Card
               title="Soirée de Rentrée 2024"
@@ -130,19 +130,19 @@ export default function Home() {
       </section>
 
       {/* CTA Section - Bar ISIC */}
-      <section className="py-16 sm:py-20 lg:py-24 bg-[var(--black)] text-white">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="grid md:grid-cols-2 gap-8 lg:gap-12 items-center">
+      <section className="py-20 sm:py-24 lg:py-32 bg-[var(--black)] text-white">
+        <div className="max-w-7xl mx-auto px-6 sm:px-12 lg:px-16 xl:px-24">
+          <div className="grid md:grid-cols-2 gap-10 lg:gap-16 xl:gap-20 items-center">
             <div className="order-2 md:order-1">
-              <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold mb-4 sm:mb-6">
+              <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold mb-6 sm:mb-8">
                 Découvrez le Bar ISIC
               </h2>
-              <p className="text-base sm:text-lg text-gray-300 mb-6 sm:mb-8 leading-relaxed">
+              <p className="text-base sm:text-lg text-gray-300 mb-8 sm:mb-10 leading-relaxed">
                 Notre bar étudiant situé à la HELHa Mons est le point de rencontre
                 incontournable pour tous les étudiants. Ambiance chaleureuse, tarifs
                 étudiants et événements réguliers.
               </p>
-              <ul className="space-y-3 sm:space-y-4 mb-6 sm:mb-8">
+              <ul className="space-y-4 sm:space-y-5 mb-8 sm:mb-10">
                 <li className="flex items-center gap-3">
                   <div className="w-2 h-2 bg-[var(--burgundy)] rounded-full flex-shrink-0" />
                   <span className="text-sm sm:text-base">Chaussée de Binche 159, 7000 Mons</span>
@@ -171,16 +171,16 @@ export default function Home() {
       </section>
 
       {/* Social Media CTA */}
-      <section className="py-16 sm:py-20 lg:py-24 bg-gradient-to-br from-[var(--burgundy)] to-[var(--burgundy-dark)] text-white">
-        <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
-          <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold mb-4 sm:mb-6">
+      <section className="py-20 sm:py-24 lg:py-32 bg-gradient-to-br from-[var(--burgundy)] to-[var(--burgundy-dark)] text-white">
+        <div className="max-w-4xl mx-auto px-6 sm:px-12 lg:px-16 text-center">
+          <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold mb-6 sm:mb-8">
             Suivez-nous sur les réseaux
           </h2>
-          <p className="text-base sm:text-lg text-white/90 mb-8 sm:mb-10 leading-relaxed">
+          <p className="text-base sm:text-lg text-white/90 mb-10 sm:mb-12 leading-relaxed">
             Restez informés de tous nos événements, photos et actualités en nous
             suivant sur Instagram et Facebook !
           </p>
-          <div className="flex flex-col sm:flex-row gap-4 sm:gap-6 justify-center">
+          <div className="flex flex-col sm:flex-row gap-5 sm:gap-6 justify-center">
             <a
               href="https://www.instagram.com/cercle_isic/"
               target="_blank"
