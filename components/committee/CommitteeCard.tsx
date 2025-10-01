@@ -1,5 +1,6 @@
 import Image from 'next/image';
 import { Committee } from '@/types';
+import { getRoleTitle, sortMembersByRole } from '@/lib/committees';
 
 interface CommitteeCardProps {
   committee: Committee;
@@ -7,6 +8,8 @@ interface CommitteeCardProps {
 }
 
 export default function CommitteeCard({ committee, reverse = false }: CommitteeCardProps) {
+  // Sort members by role order
+  const sortedMembers = sortMembersByRole(committee.members, committee.roles);
   return (
     <div
       className={`flex flex-col ${
@@ -40,26 +43,30 @@ export default function CommitteeCard({ committee, reverse = false }: CommitteeC
         )}
 
         <ul className="space-y-3">
-          {committee.members.map((member, index) => (
-            <li
-              key={index}
-              className="flex items-start group hover:translate-x-2 transition-transform duration-200"
-            >
-              {/* Bullet point */}
-              <span className="inline-block w-2 h-2 bg-[var(--burgundy)] rounded-full mt-2 mr-3 flex-shrink-0 group-hover:scale-150 transition-transform" />
+          {sortedMembers.map((member, index) => {
+            const roleTitle = getRoleTitle(member.roleId, member.gender, committee.roles);
 
-              {/* Member info */}
-              <div>
-                <span className="font-bold text-[var(--burgundy)] text-lg">
-                  {member.role}
-                </span>
-                <span className="text-[var(--gray-dark)] mx-2">•</span>
-                <span className="text-[var(--black)] font-medium">
-                  {member.name}
-                </span>
-              </div>
-            </li>
-          ))}
+            return (
+              <li
+                key={index}
+                className="flex items-start group hover:translate-x-2 transition-transform duration-200"
+              >
+                {/* Bullet point */}
+                <span className="inline-block w-2 h-2 bg-[var(--burgundy)] rounded-full mt-2 mr-3 flex-shrink-0 group-hover:scale-150 transition-transform" />
+
+                {/* Member info */}
+                <div>
+                  <span className="font-bold text-[var(--burgundy)] text-lg">
+                    {roleTitle}
+                  </span>
+                  <span className="text-[var(--gray-dark)] mx-2">•</span>
+                  <span className="text-[var(--black)] font-medium">
+                    {member.name}
+                  </span>
+                </div>
+              </li>
+            );
+          })}
         </ul>
 
         {/* Optional: Social links or contact info */}
